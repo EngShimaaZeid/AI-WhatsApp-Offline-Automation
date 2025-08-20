@@ -1,0 +1,24 @@
+```gitignore
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# WhatsApp Session
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
